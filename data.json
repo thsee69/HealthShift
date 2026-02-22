@@ -1,0 +1,33 @@
+[
+    {
+        "date": "2/2/26",
+        "hours": "12",
+        "mood": "Dissatisfied"
+    },
+    {
+        "date": "2/3/26",
+        "hours": "12",
+        "mood": "Dissatisfied"
+    },
+    {
+        "date": "2/2/26",
+        "hours": "12",
+        "mood": "Dissatisfied"
+    },
+    {
+        "date": "2/4/26",
+        "hours": "8",
+        "mood": "Dissatisfied"
+    },
+    {
+        "date": "2/2/26",
+        "hours": "8",
+        "mood": "Satisfied"
+    },
+    {
+        "date": "2/12/26",
+        "hours": "10",
+        "mood": "Alright"
+    }
+]
+
